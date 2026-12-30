@@ -1,0 +1,20 @@
+# Секреты — НИКОГДА не коммитить
+.env
+
+# Виртуальные окружения
+.venv/
+venv/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Редакторы и IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# ОС
+Thumbs.db
+.DS_Store
